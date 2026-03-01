@@ -1,0 +1,16 @@
+{
+  "name": "django-activity",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+   "tailwind:init": "node_modules/.bin/tailwindcss init"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.2.1"
+  },
+  "dependencies": {},
+  "license": "ISC"
+}
