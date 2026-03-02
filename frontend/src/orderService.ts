@@ -20,6 +20,7 @@ export const deleteCustomer = async (id: number) => {
 };
 
 // CRUD operations for products
+// API exposes a friendly `name` field (mapped to model.product_name)
 export const createProduct = async (product: { name: string, price: number }) => {
     return axios.post(`${API_URL}/products/`, product);
 };
@@ -43,7 +44,10 @@ export const createOrder = async (order: { order_date: string, customer: number 
 
 export const getOrders = async () => {
     return axios.get(`${API_URL}/orders/`);
+};
 
+export const updateOrder = async (id: number, order: { order_date: string, customer: number }) => {
+    return axios.put(`${API_URL}/orders/${id}/`, order);
 };
 
 export const deleteOrder = async (orderId: number) => {

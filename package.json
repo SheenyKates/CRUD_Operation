@@ -1,16 +1,27 @@
 {
   "name": "django-activity",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
   "scripts": {
-   "tailwind:init": "node_modules/.bin/tailwindcss init"
+    "tailwind:init": "tailwindcss init"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.27",
-    "postcss": "^8.5.6",
-    "tailwindcss": "^4.2.1"
+    "postcss": "^8.5.6"
   },
-  "dependencies": {},
-  "license": "ISC"
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "@tailwindcss/vite": "^4.2.1"
+  },
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SheenyKates/CRUD_Operation.git"
+  },
+  "author": "",
+  "bugs": {
+    "url": "https://github.com/SheenyKates/CRUD_Operation/issues"
+  },
+  "homepage": "https://github.com/SheenyKates/CRUD_Operation#readme",
+  "description": ""
 }
